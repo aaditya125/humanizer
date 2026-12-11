@@ -1,9 +1,9 @@
 {
   "name": "humanizer",
   "private": true,
-  "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says.",
+  "description":  "A customized AI writing assistant for clear and natural language."
   "license": "MIT",
-  "repository": "github:blader/humanizer",
+  "repository": "github:a aditya125/humanizer"
   "keywords": ["pi-package"],
   "pi": {
     "skills": ["./"]
