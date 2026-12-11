@@ -1,0 +1,32 @@
+# Development Guidelines
+
+## Project
+
+Humanizer – Natural Writing Assistant
+
+## Maintainer
+
+aaditya125
+
+## Project Purpose
+
+Maintain and improve this customized Humanizer
+agent skill for clear, natural, and readable writing.
+
+## Development Rules
+
+1. Preserve factual accuracy.
+2. Keep the writer's original meaning.
+3. Maintain compatibility with supported agents.
+4. Keep README.md and SKILL.md consistent.
+5. Update CHANGELOG.md when behavior changes.
+6. Preserve original MIT license notices.
+7. Test all configuration changes before publishing.
+
+## Original Project
+
+This repository is an adaptation of:
+
+https://github.com/aaditya125/humanizer
+
+Retain applicable upstream attribution
