@@ -1,16 +1,16 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
-  "name": "humanizer",
+  "name": "aaditya-humanizer",
   "owner": {
-    "name": "blader",
-    "url": "https://github.com/blader"
+    "name": "aaditya125",
+    "url": "https://github.com/aaditya125"
   },
-  "description": "Install Humanizer as a Claude plugin.",
+  "description": "Install the Humanizer plugin for Claude.",
   "plugins": [
     {
-      "name": "humanizer",
+      "name": "aaditya125humanizer",
       "source": "./",
-      "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says.",
+      "description": "Make AI-sounding text sound like the writer without changing what it means.",
       "license": "MIT",
       "keywords": ["writing", "editing", "humanize", "prose", "style"]
     }
