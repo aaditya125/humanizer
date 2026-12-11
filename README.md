@@ -48,7 +48,7 @@ Improvements and modifications are documented in CHANGELOG.md.
 
 This project builds upon the open-source work of:
 
-https://github.com/blader/humanizer
+https://github.com/aaditya125/humanizer
 
 The original MIT license and applicable copyright notices are retained.
 
